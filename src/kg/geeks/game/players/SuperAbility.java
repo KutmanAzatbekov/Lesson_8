@@ -1,0 +1,11 @@
+package kg.geeks.game.players;
+
+public enum SuperAbility {
+    HEAL,
+    CRITICAL_DAMAGE,
+    BOOST,
+    BLOCK_REVERT,
+    TNT,
+    SUMMONED_SAITAMA,
+    ROBBERY
+}
